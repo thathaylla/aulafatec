@@ -1,1 +1,34 @@
+import random
 
+usuario = input("Qual seu nome?")
+print(f"Oi {usuario}, vamos jogar um jogo!")
+
+numero_aleatorio = random.randint(1,100)
+numero_aleatorio = 47
+palpite = 0
+tentativa = 1
+
+while palpite != numero_aleatorio:
+
+    print("Pensei em um numero entre 1 e 100, tente adivinhar!")
+    palpite = int(input("Qual seu palpite?"))
+
+    if palpite == numero_aleatorio:
+        print(f"Você acertou {usuario}")
+    elif palpite<numero_aleatorio:
+        print(f"Não foi dessa vez {usuario}, o número escolhido é menor que o palpite")
+    else:
+        print(f"Não foi dessa vez {usuario}, o número escolhido é maior que o palpite")
+
+    if tentativa == 1:
+        print("Errouuu!")        
+    elif tentativa == 2:
+        print(" Tente novamente!")
+    elif tentativa == 3:
+        print(" Tente otra vez!")    
+    elif tentativa == 4:
+        print("Afff, tenta denovo!") 
+    elif tentativa == 5:
+        print(" Chega né!")
+        break
+    tentativa += 1
